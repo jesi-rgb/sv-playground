@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+:root {
+	--color-base-100: oklch(100% 0 0);
+	--color-base-200: oklch(96% 0 0);
+	--color-base-300: oklch(92% 0 0);
+	--color-base-content: oklch(25% 0 0);
+
+	--color-primary: oklch(65% 0.15 250);
+	--color-primary-focus: oklch(60% 0.16 250);
+	--color-primary-content: oklch(100% 0 0);
+
+	--color-secondary: oklch(62% 0.2 270);
+	--color-secondary-focus: oklch(57% 0.21 270);
+	--color-secondary-content: oklch(100% 0 0);
+
+	--color-accent: oklch(75% 0.15 85);
+	--color-accent-focus: oklch(70% 0.16 85);
+	--color-accent-content: oklch(100% 0 0);
+
+	--color-neutral: oklch(35% 0.02 250);
+	--color-neutral-focus: oklch(30% 0.02 250);
+	--color-neutral-content: oklch(100% 0 0);
+}
